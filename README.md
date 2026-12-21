@@ -8,8 +8,7 @@ Each topic describes what we did, in what order, what went wrong and how we solv
 
 | Topic | Tested with | Last reviewed |
 |---|---|---|
-
-The first topics are in preparation.
+| [EBS 12.2: updating to the Next Generation Technology Stack](topics/ebs-next-gen-tech-stack/README.md) | EBS 12.2.15, DB 19.33, OL 8.10 | 2026-12-21 |
 
 ## How to use these notes
 

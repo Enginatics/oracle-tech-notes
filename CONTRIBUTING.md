@@ -13,7 +13,7 @@ One folder per topic under `topics/`, named in lowercase with hyphens (`oracle-l
 
 ## Oracle material
 
-- **Do** name a My Oracle Support document by its ID and title, e.g. "Doc ID 1234567.1, *Title of the note*", and say what to look for in it.
+- **Do** name a My Oracle Support document by its article ID (KA or KB number) and title, e.g. "KA1111, *Title of the note*", and say what to look for in it. Use the article ID, not the former Doc ID (e.g. 1234567.1).
 - **Do not** copy or closely paraphrase text, tables, scripts, screenshots or patch lists from My Oracle Support or other non-public Oracle material. My Oracle Support content is for licensed customers only.
 - **Do not** add Oracle software, patches or files extracted from them, including scripts Oracle ships in patches.
 - Quoting public Oracle documentation (docs.oracle.com) is fine in short excerpts with a link.

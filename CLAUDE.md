@@ -7,7 +7,7 @@ This is a public repository of Enginatics technical notes on Oracle E-Business S
 - Work on a local branch `draft/<topic>`; never push it. Merge to `main` only by squash merge after the second review in `REVIEW.md`, and only when the maintainer asks.
 - Start from `topics/_template/README.md`. Fill in "Tested with" and "Last reviewed" only with facts the maintainer confirms.
 - Material from internal sources (runbooks, support tickets, customer files, logs) may be used as a basis, but rewrite it: replace every name, host, path and number with the placeholders in `CONTRIBUTING.md`, and leave out anything that identifies a customer.
-- My Oracle Support: refer to a note by its Doc ID and title only. Never copy or closely paraphrase its content, even if it is in an internal file you have read.
+- My Oracle Support: refer to a note by its article ID (KA or KB number, e.g. KA1111) and title only. Never copy or closely paraphrase its content, even if it is in an internal file you have read.
 
 ## Before committing
 

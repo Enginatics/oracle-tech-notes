@@ -4,7 +4,7 @@
 |---|---|
 | Tested with | e.g. EBS 12.2.x, AD/TXK Delta N, Oracle Database 19c, Oracle Linux 8.x |
 | Last reviewed | YYYY-MM-DD |
-| Oracle references | Doc ID nnnnnnn.1, *Title of the note* |
+| Oracle references | KAnnnn, *Title of the note* |
 
 ## Summary
 

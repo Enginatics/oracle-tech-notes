@@ -24,7 +24,7 @@ If something confidential is ever pushed, do not just delete it in a new commit:
 
 ### Oracle material
 
-- [ ] No text, tables, scripts, screenshots or patch lists copied or closely paraphrased from My Oracle Support. References name the Doc ID and title only.
+- [ ] No text, tables, scripts, screenshots or patch lists copied or closely paraphrased from My Oracle Support. References name the article ID (KA or KB number) and title only.
 - [ ] No Oracle software, patches or files extracted from them.
 - [ ] Quotes from public Oracle documentation are short and linked.
 - [ ] No Oracle logos; trademarks used only to name the products.
