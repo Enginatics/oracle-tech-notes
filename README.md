@@ -9,6 +9,7 @@ Each topic describes what we did, in what order, what went wrong and how we solv
 | Topic | Tested with | Last reviewed |
 |---|---|---|
 | [EBS 12.2: updating to the Next Generation Technology Stack](topics/ebs-next-gen-tech-stack/README.md) | EBS 12.2.15, DB 19.33, OL 8.10 | 2026-12-21 |
+| [Enterprise Command Center: upgrading the framework from V13 to V16](topics/ecc-v13-to-v16/README.md) | ECC V13 to V16, EBS 12.2.15, DB 19.33, OL 7.6 | 2026-12-22 |
 
 ## How to use these notes
 
